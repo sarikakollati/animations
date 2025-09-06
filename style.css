@@ -1,0 +1,82 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+body{
+    height:600px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:4px;
+    
+}
+.container{
+    width:2px;
+    height:10px;
+    border:6px solid;
+   border-radius:40%;
+   transition:all 1s ease;
+   animation-name:a; 
+  animation-iteration-count:infinite;
+  animation-timing-function:ease ;
+}
+@keyframes a{
+    0%{
+        transform:scaleY(1)
+    }
+    50%{
+        transform:scaleY(15);
+    }
+    100%{
+        transform: scaleY(2);
+    }
+}
+.child-1{
+ animation-duration:3s;
+}
+.child-2{
+   animation-duration:2.3s ; 
+}
+.child-3{
+   animation-duration:2.9s ; 
+}
+.child-4{
+   animation-duration:2s ; 
+}
+.child-5{
+   animation-duration:2.8s ; 
+}
+.child-6{
+   animation-duration:2.3s ; 
+}
+.child-7{
+   animation-duration:2s ; 
+}
+.child-8{
+   animation-duration:3s ; 
+}
+.child-9{
+ animation-duration:3s;
+}
+.child-10{
+   animation-duration:2.3s ; 
+}
+.child-11{
+   animation-duration:2.9s ; 
+}
+.child-12{
+   animation-duration:2s ; 
+}
+.child-13{
+   animation-duration:2.8s ; 
+}
+.child-14{
+   animation-duration:2.3s ; 
+}
+.child-15{
+   animation-duration:2s ; 
+}
+.child-16{
+   animation-duration:3s ; 
+}
